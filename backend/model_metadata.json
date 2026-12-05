@@ -1,0 +1,25 @@
+{
+  "class_mapping": [
+    {"label": 0, "outcome": "away_win"},
+    {"label": 1, "outcome": "draw"},
+    {"label": 2, "outcome": "home_win"}
+  ],
+  "training_feature_order": [
+    "HomeElo", "AwayElo", "Form3Home", "Form5Home", "Form3Away", "Form5Away",
+    "ProbHome", "ProbDraw", "ProbAway", "HandiSize", "HomeShots_Avg5",
+    "HomeTarget_Avg5", "HomeCorners_Avg5", "HomeYellow_Avg5", "AwayShots_Avg5",
+    "AwayTarget_Avg5", "AwayCorners_Avg5", "AwayYellow_Avg5", "HTHome_Avg5", "HTAway_Avg5"
+  ],
+  "imputer_output_order": [
+    "HomeElo", "AwayElo", "Form3Home", "Form5Home", "Form3Away", "Form5Away",
+    "ProbHome", "ProbDraw", "ProbAway", "HandiSize", "HomeShots_Avg5",
+    "HomeTarget_Avg5", "HomeCorners_Avg5", "HomeYellow_Avg5", "AwayShots_Avg5",
+    "AwayTarget_Avg5", "AwayCorners_Avg5", "AwayYellow_Avg5", "HTHome_Avg5", "HTAway_Avg5",
+    "missingindicator_HomeElo", "missingindicator_AwayElo", "missingindicator_ProbHome",
+    "missingindicator_ProbDraw", "missingindicator_ProbAway", "missingindicator_HandiSize"
+  ],
+  "training_sklearn_version": "1.6.1",
+  "probability_method": null,
+  "label_source": "Group_4_Project_fixed (1).ipynb cell 40",
+  "feature_source": "Group_4_Project_fixed (1).ipynb cells 31 and 43"
+}

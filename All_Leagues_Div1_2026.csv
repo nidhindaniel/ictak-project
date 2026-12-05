@@ -1,0 +1,146 @@
+Team,League,Elo,Form3,Form5,Shots_Avg5,Target_Avg5,Corners_Avg5,Yellow_Avg5,HT_Avg5
+Arsenal,Premier League,2039.8,4.0,10.0,17.0,7.4,7.2,1.6,1.0
+Manchester City,Premier League,1997.45,5.0,6.0,16.2,7.0,6.4,2.0,0.6
+Liverpool,Premier League,1949.34,9.0,12.0,19.0,7.6,6.8,1.2,1.0
+Brighton & Hove Albion,Premier League,1889.08,6.0,12.0,16.6,7.0,6.6,1.2,1.4
+Aston Villa,Premier League,1895.07,1.0,7.0,15.4,5.6,5.6,2.0,1.0
+Chelsea,Premier League,1870.66,9.0,10.0,15.2,5.8,5.8,2.4,0.8
+Newcastle United,Premier League,1865.22,0.0,1.0,13.2,4.4,5.6,1.8,0.6
+Manchester United,Premier League,1829.58,3.0,3.0,12.4,4.8,5.6,2.0,0.6
+Leeds United,Premier League,1827.52,6.0,12.0,15.4,6.6,5.6,1.8,1.0
+Tottenham Hotspur,Premier League,1828.44,3.0,9.0,13.8,5.4,6.0,1.4,0.6
+Nottingham Forest,Premier League,1810.29,7.0,11.0,14.8,6.4,6.6,1.8,0.8
+Brentford,Premier League,1795.0,6.0,12.0,15.6,5.8,5.2,1.8,1.0
+Fulham,Premier League,1787.36,7.0,8.0,13.6,4.8,5.0,2.4,0.8
+AFC Bournemouth,Premier League,1782.42,1.0,7.0,13.0,4.6,6.4,1.6,0.8
+Crystal Palace,Premier League,1764.44,3.0,3.0,12.8,4.2,6.4,2.0,0.4
+Everton,Premier League,1746.77,7.0,10.0,14.0,5.2,5.2,1.6,1.0
+Sunderland,Premier League,1716.69,9.0,13.0,15.0,5.8,5.4,1.4,0.8
+Ipswich Town,Premier League,1688.79,4.0,4.0,11.6,4.6,5.8,2.0,0.2
+Coventry City,Premier League,1673.77,2.0,4.0,11.8,4.2,5.4,2.8,0.2
+Hull City,Premier League,1655.88,4.0,8.0,13.6,5.2,5.4,1.6,0.2
+FC Barcelona,La Liga,2040.84,9.0,13.0,18.6,8.8,6.8,1.2,1.2
+Real Madrid,La Liga,1995.01,5.0,9.0,15.6,6.2,6.6,2.0,1.0
+Atletico Madrid,La Liga,1915.95,6.0,12.0,16.8,6.8,6.6,1.6,1.0
+Real Betis,La Liga,1829.27,1.0,4.0,14.6,5.2,5.0,1.8,0.6
+Villarreal CF,La Liga,1801.94,6.0,12.0,16.2,6.6,6.8,2.0,1.0
+Athletic Club,La Liga,1790.9,4.0,7.0,13.8,5.6,5.6,1.6,0.8
+Sevilla FC,La Liga,1770.96,7.0,8.0,15.0,5.4,5.4,2.0,0.8
+Real Sociedad,La Liga,1760.01,6.0,7.0,13.6,4.4,6.4,2.2,0.6
+CA Osasuna,La Liga,1731.5,7.0,10.0,11.8,4.0,5.6,1.6,0.8
+RC Celta de Vigo,La Liga,1724.66,2.0,3.0,12.2,3.8,4.6,1.6,0.4
+Rayo Vallecano,La Liga,1720.01,1.0,2.0,12.0,4.2,4.8,1.8,0.2
+Getafe CF,La Liga,1706.64,5.0,8.0,14.2,5.0,6.0,2.4,0.4
+Valencia CF,La Liga,1682.84,3.0,4.0,11.6,3.8,4.4,2.0,0.6
+Deportivo Alaves,La Liga,1679.8,6.0,12.0,14.6,5.2,6.2,1.8,0.8
+RCD Espanyol,La Liga,1671.06,6.0,7.0,13.2,5.0,5.6,1.4,0.8
+Real Racing Club,La Liga,1658.58,7.0,13.0,13.6,4.8,6.2,1.2,0.6
+Levante UD,La Liga,1645.96,2.0,2.0,11.0,3.4,5.0,2.8,0.4
+Elche CF,La Liga,1631.26,2.0,2.0,12.4,4.2,4.6,2.2,0.2
+Deportivo de La Coruna,La Liga,1629.04,3.0,3.0,12.0,4.2,4.2,2.2,0.6
+Malaga CF,La Liga,1612.92,1.0,1.0,12.0,3.8,5.2,1.8,0.2
+FC Bayern Munich,Bundesliga,2029.93,9.0,15.0,17.6,8.0,8.0,1.8,1.4
+Borussia Dortmund,Bundesliga,1898.56,9.0,11.0,16.0,6.4,6.2,1.4,0.8
+Bayer 04 Leverkusen,Bundesliga,1876.24,3.0,9.0,15.2,5.2,5.2,2.0,0.6
+RB Leipzig,Bundesliga,1844.4,7.0,13.0,14.8,6.8,6.2,1.8,0.8
+VfB Stuttgart,Bundesliga,1810.63,6.0,12.0,14.4,5.8,4.8,1.8,1.0
+SC Freiburg,Bundesliga,1801.85,3.0,9.0,15.2,6.0,4.8,2.4,0.6
+Eintracht Frankfurt,Bundesliga,1773.92,2.0,6.0,13.4,4.2,5.0,1.6,0.4
+SV Werder Bremen,Bundesliga,1754.78,7.0,13.0,15.8,6.8,5.6,1.8,1.0
+Borussia Monchengladbach,Bundesliga,1729.61,2.0,5.0,13.8,4.8,4.8,2.2,0.4
+1. FSV Mainz 05,Bundesliga,1720.04,3.0,6.0,12.6,4.6,5.8,1.8,0.6
+1. FC Union Berlin,Bundesliga,1714.51,1.0,4.0,12.4,3.8,5.2,2.0,0.2
+TSG 1899 Hoffenheim,Bundesliga,1709.25,2.0,3.0,11.2,4.0,4.8,2.0,0.4
+FC Augsburg,Bundesliga,1702.17,7.0,13.0,14.6,5.6,5.8,1.6,1.0
+1. FC Koln,Bundesliga,1687.67,7.0,8.0,12.4,4.8,4.8,1.8,0.8
+Hamburger SV,Bundesliga,1674.11,5.0,6.0,13.4,5.4,5.4,2.0,0.4
+SC Paderborn 07,Bundesliga,1650.01,7.0,7.0,12.6,4.6,3.4,2.6,0.4
+FC Schalke 04,Bundesliga,1643.05,1.0,2.0,9.8,3.2,4.2,1.4,0.4
+SV Elversberg,Bundesliga,1614.27,1.0,1.0,9.8,3.0,5.0,2.2,0.2
+Inter Milan,Serie A,1958.26,9.0,13.0,18.8,7.0,6.8,1.8,1.4
+AS Roma,Serie A,1873.36,9.0,12.0,16.8,6.2,5.6,1.0,1.0
+AC Milan,Serie A,1840.39,7.0,13.0,15.6,6.0,7.0,1.2,0.8
+Juventus FC,Serie A,1833.69,9.0,12.0,17.0,7.4,5.6,1.8,1.0
+SSC Napoli,Serie A,1828.34,4.0,10.0,15.2,6.2,4.6,1.2,0.8
+S.S. Lazio,Serie A,1813.91,3.0,9.0,15.0,6.2,6.0,1.4,0.8
+Atalanta BC,Serie A,1809.22,6.0,12.0,13.0,5.4,6.0,1.8,0.6
+Bologna FC 1909,Serie A,1781.25,7.0,8.0,14.6,5.0,5.0,1.8,0.8
+Como 1907,Serie A,1735.66,6.0,9.0,15.0,5.2,5.8,1.2,0.6
+Torino FC,Serie A,1723.76,4.0,7.0,13.0,5.0,5.6,1.8,0.8
+ACF Fiorentina,Serie A,1712.1,0.0,3.0,12.0,3.8,4.4,1.6,0.6
+Udinese Calcio,Serie A,1703.26,6.0,8.0,12.8,4.8,3.8,1.8,0.8
+Genoa CFC,Serie A,1692.96,3.0,6.0,13.8,5.2,5.8,1.8,0.6
+U.S. Sassuolo Calcio,Serie A,1683.03,3.0,9.0,14.4,5.6,5.0,2.0,1.0
+AC Monza,Serie A,1672.71,4.0,7.0,13.0,4.8,6.0,2.6,0.4
+Cagliari Calcio,Serie A,1660.81,1.0,3.0,13.0,4.0,4.6,2.2,0.6
+Parma Calcio 1913,Serie A,1655.87,0.0,0.0,11.0,3.6,4.0,2.0,0.4
+Frosinone Calcio,Serie A,1645.92,7.0,9.0,14.2,5.4,4.2,2.0,0.8
+U.S. Lecce,Serie A,1635.29,0.0,1.0,10.0,3.6,3.8,1.8,0.2
+Venezia FC,Serie A,1627.71,1.0,2.0,10.2,3.4,3.6,2.2,0.4
+Paris Saint-Germain,Ligue 1,1986.97,6.0,12.0,16.4,7.4,7.2,1.6,1.0
+AS Monaco,Ligue 1,1794.42,3.0,6.0,14.4,5.4,4.4,2.0,0.8
+Olympique de Marseille,Ligue 1,1787.44,7.0,13.0,16.4,6.4,6.4,1.6,0.8
+LOSC Lille,Ligue 1,1767.13,4.0,10.0,15.4,6.0,3.8,2.2,0.8
+Olympique Lyonnais,Ligue 1,1752.62,1.0,4.0,11.6,4.6,5.8,2.2,0.4
+OGC Nice,Ligue 1,1748.71,4.0,7.0,16.2,6.2,5.4,1.4,0.8
+RC Lens,Ligue 1,1739.13,6.0,9.0,14.8,5.6,5.6,2.4,0.8
+RC Strasbourg Alsace,Ligue 1,1721.13,7.0,11.0,16.2,6.6,6.4,1.6,1.0
+Stade Rennais,Ligue 1,1716.27,4.0,5.0,13.2,4.8,5.4,1.4,0.4
+Stade Brestois 29,Ligue 1,1708.4,6.0,12.0,14.2,5.2,5.4,2.8,0.8
+Toulouse FC,Ligue 1,1694.44,3.0,4.0,12.4,4.4,4.0,1.6,0.6
+Paris FC,Ligue 1,1670.54,4.0,4.0,11.0,3.8,5.2,2.2,0.4
+AJ Auxerre,Ligue 1,1657.53,1.0,4.0,11.6,4.0,4.0,2.0,0.4
+FC Lorient,Ligue 1,1646.74,0.0,4.0,12.0,4.2,5.0,1.6,0.6
+Le Mans FC,Ligue 1,1640.65,6.0,12.0,14.8,5.8,5.4,1.8,1.0
+ES Troyes AC,Ligue 1,1632.02,7.0,8.0,12.0,4.2,5.6,2.2,0.4
+Le Havre AC,Ligue 1,1617.51,4.0,5.0,11.0,3.6,5.2,2.8,0.4
+Angers SCO,Ligue 1,1613.47,0.0,1.0,10.6,3.2,4.0,2.2,0.2
+S.L. Benfica,Primeira Liga,1858.5,5.0,9.0,14.6,6.0,6.2,1.6,0.6
+FC Porto,Primeira Liga,1855.49,9.0,15.0,17.8,7.8,6.4,1.6,1.0
+Sporting CP,Primeira Liga,1856.03,6.0,12.0,16.6,6.4,6.2,2.2,1.2
+S.C. Braga,Primeira Liga,1751.75,6.0,7.0,14.0,5.6,5.4,1.8,1.0
+Vitoria S.C.,Primeira Liga,1689.53,3.0,4.0,13.2,3.8,4.6,2.4,0.2
+F.C. Famalicao,Primeira Liga,1652.7,1.0,2.0,11.6,3.4,4.4,2.0,0.4
+C.D. Santa Clara,Primeira Liga,1635.82,1.0,5.0,11.4,4.2,4.4,1.8,0.6
+Gil Vicente F.C.,Primeira Liga,1624.53,7.0,10.0,11.8,4.4,4.0,2.0,0.8
+Moreirense F.C.,Primeira Liga,1616.03,7.0,11.0,14.8,5.6,6.0,2.2,1.0
+Casa Pia A.C.,Primeira Liga,1606.03,5.0,11.0,11.2,3.2,5.4,2.2,0.6
+Rio Ave F.C.,Primeira Liga,1594.46,4.0,7.0,13.0,4.8,5.0,2.0,0.4
+G.D. Estoril Praia,Primeira Liga,1584.88,5.0,6.0,10.0,3.4,5.4,1.8,0.4
+F.C. Arouca,Primeira Liga,1578.74,5.0,9.0,12.8,4.6,4.4,2.0,0.4
+C.D. Nacional,Primeira Liga,1566.71,4.0,8.0,13.6,5.0,4.8,2.2,0.6
+C.F. Estrela da Amadora,Primeira Liga,1551.87,5.0,8.0,13.4,5.2,5.6,2.0,0.6
+C.S. Maritimo,Primeira Liga,1546.87,1.0,2.0,10.4,3.6,5.0,1.6,0.2
+F.C. Alverca,Primeira Liga,1533.57,1.0,4.0,11.2,3.8,4.0,2.0,0.2
+Academico de Viseu F.C.,Primeira Liga,1519.51,1.0,2.0,8.6,2.6,4.2,2.0,0.0
+PSV Eindhoven,Eredivisie,1811.81,7.0,13.0,14.2,6.0,6.4,2.0,1.2
+Feyenoord,Eredivisie,1775.38,7.0,11.0,14.6,6.4,6.0,1.6,0.6
+AFC Ajax,Eredivisie,1761.64,7.0,13.0,15.6,6.8,7.6,1.0,1.0
+AZ Alkmaar,Eredivisie,1726.92,4.0,4.0,11.6,4.2,4.6,1.6,1.0
+FC Twente,Eredivisie,1711.65,7.0,8.0,13.2,4.6,5.8,1.6,0.6
+FC Utrecht,Eredivisie,1678.54,5.0,6.0,12.6,4.6,5.0,2.2,0.6
+NEC Nijmegen,Eredivisie,1643.44,7.0,7.0,12.6,5.2,4.8,2.0,0.6
+Go Ahead Eagles,Eredivisie,1634.29,5.0,9.0,12.6,5.0,6.4,3.0,0.8
+SC Heerenveen,Eredivisie,1621.22,9.0,13.0,13.4,5.6,6.6,1.8,0.8
+Sparta Rotterdam,Eredivisie,1604.07,3.0,3.0,9.6,3.2,5.0,2.2,0.6
+FC Groningen,Eredivisie,1595.22,6.0,12.0,12.2,4.4,6.4,1.4,0.8
+Fortuna Sittard,Eredivisie,1588.9,1.0,4.0,11.2,3.8,4.8,1.6,0.4
+PEC Zwolle,Eredivisie,1572.84,7.0,13.0,12.6,5.4,5.0,1.2,1.0
+Excelsior Rotterdam,Eredivisie,1556.1,5.0,5.0,11.4,4.0,4.4,2.4,0.6
+Willem II,Eredivisie,1546.48,1.0,2.0,9.8,2.6,4.4,2.2,0.2
+SC Cambuur,Eredivisie,1536.9,6.0,9.0,12.8,4.6,4.8,2.2,0.4
+ADO Den Haag,Eredivisie,1529.63,0.0,3.0,11.0,3.4,4.8,2.6,0.2
+SC Telstar,Eredivisie,1507.11,0.0,1.0,9.6,3.0,4.4,2.6,0.2
+Mohun Bagan Super Giant,Indian Super League,1484.81,7.0,13.0,12.2,4.6,5.6,1.8,0.8
+Bengaluru FC,Indian Super League,1463.91,5.0,8.0,11.0,3.4,4.6,2.0,0.6
+FC Goa,Indian Super League,1444.25,9.0,10.0,11.8,4.2,4.4,2.2,0.6
+Mumbai City FC,Indian Super League,1431.39,4.0,5.0,10.0,3.6,4.2,2.2,0.2
+NorthEast United FC,Indian Super League,1423.82,5.0,6.0,12.4,4.6,5.0,2.6,0.4
+Kerala Blasters FC,Indian Super League,1405.94,6.0,7.0,12.4,4.6,5.0,2.2,0.4
+Chennaiyin FC,Indian Super League,1396.52,1.0,1.0,8.8,2.4,3.6,2.4,0.0
+Odisha FC,Indian Super League,1388.06,0.0,3.0,10.2,3.2,3.2,2.0,0.2
+East Bengal FC,Indian Super League,1371.22,0.0,3.0,9.8,3.4,3.4,3.0,0.0
+Punjab FC,Indian Super League,1366.4,4.0,5.0,11.8,3.8,4.2,2.4,0.4
+SC Delhi,Indian Super League,1352.81,6.0,7.0,11.2,4.0,3.6,1.8,0.6
+Churchill Brothers FC Goa,Indian Super League,1338.51,7.0,9.0,11.8,4.0,5.0,2.2,0.2
+Inter Kashi FC,Indian Super League,1319.51,3.0,4.0,9.6,2.6,3.8,2.0,0.4
