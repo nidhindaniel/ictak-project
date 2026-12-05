@@ -1,5 +1,7 @@
 # Match Predictor
 
+Repository: `ictak-project`.
+
 A responsive football matchup predictor built with Flask and Next.js. It reads `All_Leagues_Div1_2026.csv` once on backend startup, lists the eight leagues and their clubs, and uses the supplied trained SVM to predict a home win, draw or away win. The UI supports typo-tolerant team search and a comparison of the two clubs' source statistics.
 
 ![Desktop predictor interface](docs/predictor-desktop.png)
